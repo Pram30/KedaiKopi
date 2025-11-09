@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Kopi - Rasakan Keajaiban Setiap Seduhan</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #6c5ce7; /* Purple */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        nav {
+            margin: 20px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffeaa7; /* Light yellow */
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom right, #6c5ce7, #d63031); /* Gradient effect */
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        .cta {
+            background-color: #ff7675; /* Soft red */
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .cta:hover {
+            background-color: #ff5964; /* Darker red */
+        }
+        .section {
+            background: #ffffff; /* White background for sections */
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+        }
+        .testimonial {
+            border-left: 5px solid #6c5ce7;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .menu-list {
+            list-style-type: none; /* Remove default bullet points */
+            padding: 0;
+        }
+        .menu-list li {
+            padding: 10px;
+            border-bottom: 1px solid #eee; /* Light gray border */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .form-control {
+            margin: 10px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .form-control input,
+        .form-control button {
+            padding: 10px;
+            width: 100%;
+            max-width: 300px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .form-control button {
+            background-color: #6c5ce7; /* Purple */
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .form-control button:hover {
+            background-color: #5a47d6; /* Darker purple */
+        }
+        .social-icons {
+            margin: 10px 0;
+        }
+        .social-icons a {
+            margin: 0 15px;
+            display: inline-block;
+        }
+        .social-icons img {
+            width: 30px; /* Control the size of icons */
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kedai Kopi</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Produk</a>
+        <a href="#testimonials">Testimoni</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<div class="container">
+    <section class="hero" id="home">
+        <h2>Rasakan Keajaiban Setiap Seduhan: Temukan Kopi Terbaik di Kedai Kami!</h2>
+        <a href="#order" class="cta">Pesan Kopi Sekarang dan Dapatkan Diskon 20%!</a>
+    </section>
+
+    <section class="section" id="products">
+        <h2>Deskripsi Produk</h2>
+        <p>Nikmati kelezatan kopi Arabika kami yang premium. Setiap biji kopi dipilih dengan hati-hati untuk memastikan rasa yang tak tertandingi. Dapatkan juga akses ke panduan penyeduhan rahasia kami yang akan membuat kopi Anda lebih nikmat!</p>
+        <ul>
+            <li>Rasa yang kaya dan robust</li>
+            <li>Pengalaman penyeduhan yang memuaskan</li>
+            <li>Panduan penyeduhan eksklusif</li>
+        </ul>
+    </section>
+
+    <section class="section" id="testimonials">
+        <h2>Testimoni Pelanggan</h2>
+        <div class="testimonial">
+            <p>"Sangat puas dengan rasa kopi dari kedai ini! Memang luar biasa, saya tidak bisa berhenti memesannya!"</p>
+            <footer>- Rizki</footer>
+        </div>
+        <div class="testimonial">
+            <p>"Kepuasan tertinggi! Rasa kopi yang membuat saya rindu pada rumah."</p>
+            <footer>- Ramzi</footer>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Informasi Kontak</h2>
+        <p>Email: <a href="mailto:kedaikopi@gmail.com">kedaikopi@gmail.com</a></p>
+        <p>Telepon: <a href="tel:+6281383580034">0813-8358-0034</a></p>
+        <p>Hubungi kami kapan saja, kami siap membantu Anda!</p>
+        
+        <h3>Daftar untuk Newsletter</h3>
+        <div class="form-control">
+            <input type="email" placeholder="Masukkan email Anda" required />
+            <button type="submit">Daftar Sekarang</button>
+        </div>
+    </section>
+
+    <section class="section menu">
+        <h2>Menu</h2>
+        <h3>Menu Coffee</h3>
+        <ul class="menu-list">
+            <li>Espresso <span>Rp 18,000</span></li>
+            <li>Americano <span>Rp 20,000</span></li>
+            <li>Affogato <span>Rp 23,000</span></li>
+            <li>Cappuccino <span>Rp 25,000</span></li>
+            <li>Caramel Macchiato <span>Rp 28,000</span></li>
+            <li>Caffe Latte <span>Rp 25,000</span></li>
+            <li>Kopi Susu Gula Aren <span>Rp 24,000</span></li>
+            <li>Mocca Latte <span>Rp 28,000</span></li>
+            <li>Cold Brew <span>Rp 27,000</span></li>
+            <li>Vietnam Drip <span>Rp 23,000</span></li>
+        </ul>
+        <h3>Menu Non-Coffee</h3>
+        <ul class="menu-list">
+            <li>Chocolate <span>Rp 22,000</span></li>
+            <li>Matcha <span>Rp 26,000</span></li>
+            <li>Red Velvet <span>Rp 25,000</span></li>
+            <li>Taro <span>Rp 25,000</span></li>
+            <li>Lemon Tea <span>Rp 18,000</span></li>
+            <li>Lychee Tea <span>Rp 20,000</span></li>
+            <li>Honey Ginger Tea <span>Rp 22,000</span></li>
+            <li>Mineral Water <span>Rp 10,000</span></li>
+            <li>Strawberry Smoothie <span>Rp 28,000</span></li>
+        </ul>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2025 Kedai Kopi. Semua hak dilindungi.</p>
+    <div class="social-icons">
+        <a href="https://instagram.com" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://tiktok.com" target="_blank"><img src="tiktok-icon.png" alt="TikTok"></a>
+    </div>
+</footer>
+
+</body>
+</html>
